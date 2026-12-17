@@ -1,0 +1,18 @@
+.feynman__title {
+  margin: auto;
+  max-width: 648px;
+  text-align: center;
+  font-size: 120px;
+  line-height: 1.15;
+  font-weight: 600;
+}
+@media (max-width: 1099px) {
+  .feynman__title {
+    font-size: 82px;
+  }
+}
+@media (max-width: 760px) {
+  .feynman__title {
+    font-size: 16vw;
+  }
+}

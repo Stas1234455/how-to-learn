@@ -1,0 +1,14 @@
+.feedback {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  width: 90%;
+  margin: 0 auto;
+  padding-top: 24px;
+  border-top: 1px solid #555;
+}
+@media (max-width: 760px) {
+  .feedback {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,8 @@
+.video__item {
+  width: 515px;
+}
+@media (max-width: 760px) {
+  .video__item {
+    width: 100%;
+  }
+}

@@ -1,0 +1,11 @@
+.khan__book-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+}
+@media (max-width: 760px) {
+  .khan__book-container {
+    flex-direction: column-reverse;
+    gap: 18px;
+  }
+}

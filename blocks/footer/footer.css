@@ -1,0 +1,7 @@
+.footer {
+  padding: 60px 0 40px;
+  background: var(--dark);
+  color: white;
+  min-height: 350px;
+  box-sizing: border-box;
+}

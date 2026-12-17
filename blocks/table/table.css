@@ -1,0 +1,22 @@
+.table {
+  display: grid;
+  grid-template-columns: repeat(4,250px);
+  justify-content: space-between;
+  row-gap: 60px;
+  width: min(1100px,100%);
+  list-style: none;
+  margin: 60px auto 0;
+  padding: 0;
+}
+@media (max-width: 1099px) {
+  .table {
+    width: 90%;
+    grid-template-columns: repeat(2,47%);
+    row-gap: 32px;
+  }
+}
+@media (max-width: 560px) {
+  .table {
+    grid-template-columns: 1fr;
+  }
+}

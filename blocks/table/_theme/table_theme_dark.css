@@ -1,0 +1,5 @@
+.table_theme_dark {
+  grid-template-columns: repeat(5,200px);
+  margin-top: 80px;
+  row-gap: 80px;
+}

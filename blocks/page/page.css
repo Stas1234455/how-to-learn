@@ -1,0 +1,9 @@
+.page {
+  max-width: 1600px;
+  margin: 0 auto;
+  font-family: "Helvetica Neue",Arial,sans-serif;
+  color: #000;
+  --blue: #2f80ed;
+  --gray: #f2f2f2;
+  --dark: #1f1f1f;
+}

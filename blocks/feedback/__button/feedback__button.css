@@ -1,0 +1,11 @@
+.feedback__button {
+  background: var(--blue);
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.feedback__button:hover {
+  background: #165bbc;
+}

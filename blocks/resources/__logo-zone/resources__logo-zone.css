@@ -1,0 +1,12 @@
+.resources__logo-zone {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 80px auto 0;
+}
+@media (max-width: 760px) {
+  .resources__logo-zone {
+    flex-wrap: wrap;
+    row-gap: 30px;
+  }
+}

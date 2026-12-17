@@ -1,0 +1,15 @@
+.feynman__link {
+  position: absolute;
+  right: 48px;
+  top: 50%;
+  font-size: 36px;
+  line-height: 51px;
+}
+@media (max-width: 1099px) {
+  .feynman__link {
+    position: static;
+    display: block;
+    text-align: center;
+    font-size: 25px;
+  }
+}

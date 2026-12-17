@@ -1,0 +1,7 @@
+.video__iframe {
+  width: 100%;
+  aspect-ratio: 515/316;
+  border: 0;
+  display: block;
+  background: #161616;
+}

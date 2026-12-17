@@ -1,0 +1,9 @@
+.techniques {
+  width: 80%;
+  margin: 100px auto 0;
+}
+@media (max-width: 1149px) {
+  .techniques {
+    width: 96%;
+  }
+}

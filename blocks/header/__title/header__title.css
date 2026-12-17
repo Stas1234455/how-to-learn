@@ -1,0 +1,23 @@
+.header__title {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 0 64px;
+  width: 730px;
+  font-size: 102px;
+  line-height: 96px;
+  font-weight: 600;
+}
+@media (max-width: 1099px) {
+  .header__title {
+    font-size: 8.5vw;
+    line-height: 1;
+    width: 58%;
+  }
+}
+@media (max-width: 760px) {
+  .header__title {
+    width: 100%;
+    font-size: 14vw;
+    margin: 0;
+  }
+}

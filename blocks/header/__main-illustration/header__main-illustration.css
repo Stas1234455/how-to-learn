@@ -1,0 +1,13 @@
+.header__main-illustration {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: min(765px,59%);
+  height: auto;
+  z-index: 1;
+}
+@media (max-width: 760px) {
+  .header__main-illustration {
+    width: 77%;
+  }
+}

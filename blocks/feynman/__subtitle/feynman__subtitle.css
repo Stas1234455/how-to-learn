@@ -1,0 +1,16 @@
+.feynman__subtitle {
+  margin: 70px 0 0;
+  text-align: center;
+  font-size: 36px;
+  line-height: 51px;
+}
+@media (max-width: 1099px) {
+  .feynman__subtitle {
+    margin-top: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .feynman__subtitle {
+    font-size: 26px;
+  }
+}

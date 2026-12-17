@@ -1,0 +1,8 @@
+.feedback__text {
+  padding: 14px;
+  resize: vertical;
+  min-width: 0;
+  border: 0;
+  border-radius: 4px;
+  font: inherit;
+}

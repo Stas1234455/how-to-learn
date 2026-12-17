@@ -1,0 +1,14 @@
+.video__iframes {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: min(1050px,96%);
+  margin: 50px auto -75px;
+}
+@media (max-width: 760px) {
+  .video__iframes {
+    flex-direction: column;
+    width: 90%;
+  }
+}

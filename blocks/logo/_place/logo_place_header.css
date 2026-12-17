@@ -1,0 +1,11 @@
+.logo_place_header {
+  position: absolute;
+  top: 30px;
+  left: 64px;
+  z-index: 2;
+}
+@media (max-width: 760px) {
+  .logo_place_header {
+    left: 6%;
+  }
+}

@@ -1,0 +1,10 @@
+.two-columns__main-text {
+  width: 80%;
+  min-width: min(784px,82%);
+  flex-shrink: 0;
+}
+@media (max-width: 760px) {
+  .two-columns__main-text {
+    width: 100%;
+  }
+}

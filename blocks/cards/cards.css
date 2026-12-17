@@ -1,0 +1,22 @@
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,240px);
+  gap: 60px 100px;
+  max-width: 920px;
+  margin: 60px auto 0;
+  padding: 0;
+  list-style: none;
+}
+@media (max-width: 1099px) {
+  .cards {
+    grid-template-columns: repeat(3,1fr);
+    column-gap: 24px;
+  }
+}
+@media (max-width: 760px) {
+  .cards {
+    grid-template-columns: repeat(auto-fit,minmax(min(235px,100%),1fr));
+    width: 90%;
+    row-gap: 36px;
+  }
+}

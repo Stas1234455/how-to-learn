@@ -1,0 +1,11 @@
+.resources__logo {
+  width: 100%;
+  max-width: 270px;
+  height: 38px;
+  object-fit: contain;
+}
+@media (max-width: 760px) {
+  .resources__logo {
+    width: 80%;
+  }
+}

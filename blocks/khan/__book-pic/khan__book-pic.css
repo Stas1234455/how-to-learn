@@ -1,0 +1,11 @@
+.khan__book-pic {
+  width: min(620px,70%);
+  aspect-ratio: 620/608;
+  object-fit: cover;
+  object-position: top;
+}
+@media (max-width: 760px) {
+  .khan__book-pic {
+    width: 100%;
+  }
+}

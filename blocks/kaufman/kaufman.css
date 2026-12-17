@@ -1,0 +1,7 @@
+.kaufman {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--dark);
+  padding: 90px 0;
+}

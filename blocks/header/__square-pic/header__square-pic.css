@@ -1,0 +1,22 @@
+.header__square-pic {
+  position: absolute;
+  right: 0;
+  top: 64px;
+  width: 568px;
+  height: 568px;
+  background: var(--blue);
+}
+@media (max-width: 1099px) {
+  .header__square-pic {
+    width: 43vw;
+    height: 43vw;
+  }
+}
+@media (max-width: 760px) {
+  .header__square-pic {
+    top: auto;
+    bottom: -9vw;
+    width: 58vw;
+    height: 58vw;
+  }
+}

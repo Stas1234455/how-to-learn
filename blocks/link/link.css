@@ -1,0 +1,8 @@
+.link {
+  text-decoration: none;
+  color: var(--blue);
+  transition: opacity .3s ease;
+}
+.link:hover {
+  opacity: .62;
+}

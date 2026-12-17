@@ -1,0 +1,11 @@
+.resources__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25%;
+}
+@media (max-width: 760px) {
+  .resources__link {
+    width: 50%;
+  }
+}

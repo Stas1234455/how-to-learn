@@ -1,0 +1,11 @@
+.khan__title {
+  margin: 0;
+  font-size: 60px;
+  line-height: 1.15;
+  font-weight: 600;
+}
+@media (max-width: 760px) {
+  .khan__title {
+    font-size: 40px;
+  }
+}

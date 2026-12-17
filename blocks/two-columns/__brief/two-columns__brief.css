@@ -1,0 +1,8 @@
+.two-columns__brief {
+  width: 175px;
+  margin: 0;
+  color: var(--blue);
+  font-size: 18px;
+  line-height: 1.2;
+  font-weight: 400;
+}

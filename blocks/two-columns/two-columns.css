@@ -1,0 +1,13 @@
+.two-columns {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  margin: auto;
+  gap: 20px;
+}
+@media (max-width: 760px) {
+  .two-columns {
+    width: 88%;
+    flex-direction: column;
+  }
+}
